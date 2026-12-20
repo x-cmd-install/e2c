@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21 · **Forks**: 3 · **Open issues**: 1 · **Contributors**: 2
+- **Stars**: 21 · **Forks**: 3 · **Open issues**: 0 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 4 · **Merged PRs**: 63 · **Open PRs**: 13 · **Closed issues**: 0 · **Open issues**: 1 · **Commits**: 176
+- **Releases**: 4 · **Merged PRs**: 63 · **Open PRs**: 13 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 176
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-22 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 360d | 2025-12-24 | 1 | 14 | 11 | 0 | 1 | 15 |
-| last720d | 2024-12-29 | 4 | 63 | 13 | 0 | 1 | 176 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 1 | 14 | 11 | 0 | 0 | 15 |
+| last720d | 2024-12-30 | 4 | 63 | 13 | 0 | 0 | 176 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for e2c lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:38:51Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:34:28Z._
